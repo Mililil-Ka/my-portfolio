@@ -36,7 +36,7 @@ export default function Gallery() {
         </p>
       </motion.div>
 
-      {/* Табы стилей (адаптивные, с переносом) */}
+      {/* Табы стилей */}
       <div className="mb-10 flex flex-wrap justify-center gap-2 md:gap-3">
         {galleryStyles.map((style) => (
           <button
@@ -53,7 +53,7 @@ export default function Gallery() {
         ))}
       </div>
 
-      {/* Блок с контентом (Градиентный фон) */}
+      {/* Блок с контентом */}
       <AnimatePresence mode="wait">
         <motion.div
           key={activeStyle}
@@ -63,13 +63,10 @@ export default function Gallery() {
           transition={{ duration: 0.4 }}
           className="relative overflow-hidden rounded-card p-6 md:p-8 shadow-2xl border border-accent/30 bg-gradient-to-br from-[#1E1B4B] via-[#312E81] to-[#4C1D95]"
         >
-          {/* Декоративное свечение (розовое и голубое) */}
           <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-pink-500/20 blur-[80px]" />
           <div className="pointer-events-none absolute -left-20 -bottom-20 h-64 w-64 rounded-full bg-accent-2/20 blur-[80px]" />
 
-          {/* Контент поверх свечения */}
           <div className="relative z-10">
-            {/* Описание стиля */}
             <div className="mb-8 max-w-4xl">
               <h3 className="mb-3 text-2xl font-bold text-white">
                 {currentStyle.label}
@@ -113,7 +110,7 @@ export default function Gallery() {
         </motion.div>
       </AnimatePresence>
 
-      {/* Лайтбокс (увеличение картинки на весь экран) */}
+      {/* Лайтбокс */}
       <AnimatePresence>
         {selectedImage && (
           <motion.div
